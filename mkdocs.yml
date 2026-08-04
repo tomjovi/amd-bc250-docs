@@ -1,11 +1,12 @@
 site_name: AMD BC250 Documentation
 site_description: Comprehensive documentation for the AMD BC250 board - Linux setup, BIOS configuration, troubleshooting, and community projects
+# Korean site_description is set per-locale in the i18n plugin below
 site_author: BC250 Community
-site_url: https://elektricM.github.io/amd-bc250-docs/
+site_url: https://tomjovi.github.io/amd-bc250-docs/
 
 # Repository
 repo_name: amd-bc250-docs
-repo_url: https://github.com/elektricM/amd-bc250-docs
+repo_url: https://github.com/tomjovi/amd-bc250-docs
 edit_uri: edit/main/docs/
 
 # Copyright
@@ -38,8 +39,6 @@ theme:
         name: Switch to system preference
 
   features:
-    - navigation.instant
-    - navigation.instant.prefetch
     - navigation.sections
     - navigation.indexes
     - navigation.top
@@ -62,6 +61,68 @@ theme:
 
 # Plugins
 plugins:
+  - i18n:
+      docs_structure: suffix
+      fallback_to_default: false
+      languages:
+        - locale: en
+          default: true
+          name: English
+          build: true
+        - locale: ko
+          name: 한국어
+          build: true
+          site_name: AMD BC250 문서
+          site_description: AMD BC250 보드 종합 문서 — Linux 설치, BIOS 설정, 문제 해결, 커뮤니티 프로젝트
+          nav_translations:
+            Home: 홈
+            Contribute: 기여하기
+            Getting Started: 시작하기
+            Introduction: 소개
+            Quick Start: 빠른 시작
+            Prerequisites: 사전 준비
+            Hardware: 하드웨어
+            Specifications: 사양
+            Pinouts: 핀아웃
+            Power Requirements: 전원 요구사항
+            Cooling Solutions: 쿨링 솔루션
+            Display Connectors: 디스플레이 커넥터
+            BIOS & Firmware: BIOS 및 펌웨어
+            BIOS Flashing Guide: BIOS 플래싱 가이드
+            VRAM Configuration: VRAM 설정
+            Overclocking: 오버클럭
+            Recovery: 복구
+            Linux Setup: Linux 설정
+            Distribution Guide: 배포판 가이드
+            Fedora Setup: Fedora 설정
+            Bazzite Setup: Bazzite 설정
+            CachyOS Setup: CachyOS 설정
+            Arch Linux Setup: Arch Linux 설정
+            Debian Setup: Debian 설정
+            Alpine Setup: Alpine 설정
+            Kernel Configuration: 커널 설정
+            Mesa Installation: Mesa 설치
+            Fedora CoreOS Setup: Fedora CoreOS 설정
+            Drivers & Graphics: 드라이버 및 그래픽
+            RADV Driver: RADV 드라이버
+            Environment Variables: 환경 변수
+            System Configuration: 시스템 설정
+            GPU Governor: GPU 거버너
+            40 CU Unlock: 40 CU 잠금 해제
+            Sensors & Monitoring: 센서 및 모니터링
+            Power Management: 전원 관리
+            Gaming & Performance: 게임 및 성능
+            Game Compatibility: 게임 호환성
+            Troubleshooting: 문제 해결
+            Boot Problems: 부팅 문제
+            Display Issues: 디스플레이 문제
+            Audio Issues: 오디오 문제
+            Performance Issues: 성능 문제
+            Stability Problems: 안정성 문제
+            Community: 커뮤니티
+            Cases & Enclosures: 케이스 및 외장
+            Reference: 참고
+            Quick Reference: 빠른 참조
   - search:
       separator: '[\s\-,:!=\[\]()"/]+|(?!\b)(?=[A-Z][a-z])|\.(?!\d)|&[lg]t;'
   - tags
@@ -174,7 +235,7 @@ nav:
 extra:
   social:
     - icon: fontawesome/brands/github
-      link: https://github.com/elektricM/amd-bc250-docs
+      link: https://github.com/tomjovi/amd-bc250-docs
     - icon: fontawesome/brands/discord
       link: https://discord.com/invite/uDvkhNpxRQ
 
