@@ -8,7 +8,7 @@
 
 **Comprehensive, community-driven documentation for the AMD BC250 board.**
 
-📖 **Read the docs:** [https://elektricM.github.io/amd-bc250-docs/](https://elektricM.github.io/amd-bc250-docs/)
+📖 **Read the docs:** [https://elektricM.github.io/amd-bc250-docs/](https://elektricM.github.io/amd-bc250-docs/) (English) · [한국어 문서](https://elektricM.github.io/amd-bc250-docs/ko/)
 
 ✏️ **Contribute:** Found a solution? Add it to the docs so everyone can find it! See [CONTRIBUTING.md](CONTRIBUTING.md)
 
@@ -29,7 +29,7 @@
 
 ```bash
 # Install dependencies
-pip install mkdocs-material
+pip install -r requirements.txt
 
 # Serve locally with live reload
 mkdocs serve
