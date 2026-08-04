@@ -1,6 +1,6 @@
 # AMD BC250 Documentation
 
-[![Documentation](https://img.shields.io/badge/docs-live-blue.svg)](https://elektricM.github.io/amd-bc250-docs/)
+[![Documentation](https://img.shields.io/badge/docs-live-blue.svg)](https://tomjovi.github.io/amd-bc250-docs/)
 [![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC%20BY--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
 [![Code License: MIT](https://img.shields.io/badge/Code%20License-MIT-yellow.svg)](LICENSE)
 [![Contributions Welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg)](CONTRIBUTING.md)
@@ -8,11 +8,11 @@
 
 **Comprehensive, community-driven documentation for the AMD BC250 board.**
 
-📖 **Read the docs:** [https://elektricM.github.io/amd-bc250-docs/](https://elektricM.github.io/amd-bc250-docs/) (English) · [한국어 문서](https://elektricM.github.io/amd-bc250-docs/ko/)
+📖 **Read the docs:** [https://tomjovi.github.io/amd-bc250-docs/](https://tomjovi.github.io/amd-bc250-docs/) (English) · [한국어 문서](https://tomjovi.github.io/amd-bc250-docs/ko/)
 
 ✏️ **Contribute:** Found a solution? Add it to the docs so everyone can find it! See [CONTRIBUTING.md](CONTRIBUTING.md)
 
-[![Preview](https://elektricM.github.io/amd-bc250-docs/assets/preview.png)](https://elektricM.github.io/amd-bc250-docs/)
+[![Preview](https://tomjovi.github.io/amd-bc250-docs/assets/preview.png)](https://tomjovi.github.io/amd-bc250-docs/)
 
 ## What's Included
 
@@ -52,7 +52,7 @@ Built from:
 **Please contribute your knowledge!** Instead of posting solutions in Discord where they get lost, add them to the documentation:
 
 - **Easy way:** Click "Edit on GitHub" on any page and submit changes
-- **Report issues:** Found wrong info? [Open an issue](https://github.com/elektricM/amd-bc250-docs/issues)
+- **Report issues:** Found wrong info? [Open an issue](https://github.com/tomjovi/amd-bc250-docs/issues)
 - **Full guide:** See [CONTRIBUTING.md](CONTRIBUTING.md) for detailed instructions
 
 **What we need:**
